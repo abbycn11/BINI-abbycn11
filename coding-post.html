@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Behind The Code | Bloom Space 💻</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #fce7f3 50%, #e0f2fe 100%);
+            color: #334155;
+            min-height: 100vh;
+            padding-top: 120px;
+        }
+
+        /* --- NAV BAR --- */
+        header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 15px 7%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(236, 72, 153, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #ec4899;
+        }
+
+        nav .navigation ul {
+            display: flex;
+            align-items: center;
+            list-style: none;
+        }
+
+        nav .navigation ul li { margin-left: 30px; }
+        nav .navigation ul li a {
+            text-decoration: none;
+            color: #0284c7;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        nav .navigation ul li a:hover { color: #db2777; }
+
+        /* --- CONTAINER --- */
+        .code-container {
+            max-width: 850px;
+            margin: 0 auto 60px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(236, 72, 153, 0.1);
+            border: 2px solid #ffffff;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #db2777;
+            font-weight: 600;
+            margin-bottom: 25px;
+            transition: 0.2s;
+        }
+        .back-btn:hover { transform: translateX(-5px); }
+
+        .code-header {
+            margin-bottom: 30px;
+        }
+
+        .code-header h1 {
+            font-size: 2.3rem;
+            color: #0284c7;
+            margin-bottom: 10px;
+        }
+
+        .meta-info {
+            font-size: 0.9rem;
+            color: #64748b;
+            font-weight: 600;
+        }
+
+        .code-header p {
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #475569;
+            margin-top: 15px;
+        }
+
+        /* --- BLOCK HIGHLIGHTS --- */
+        .spec-box {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            margin: 25px 0;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+        }
+
+        .spec-box h3 {
+            color: #ec4899;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Tech Tags */
+        .tech-tags {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .tag {
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 50px;
+            text-transform: uppercase;
+        }
+        .html-tag { background: #ffedd5; color: #ea580c; }
+        .css-tag { background: #e0f2fe; color: #0284c7; }
+        .js-tag { background: #fef9c3; color: #ca8a04; }
+
+        /* Fake Code Window */
+        .mock-code {
+            background: #1e293b;
+            color: #f8fafc;
+            padding: 15px 20px;
+            border-radius: 10px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9rem;
+            overflow-x: auto;
+            margin-top: 10px;
+        }
+        .keyword { color: #f472b6; }
+        .variable { color: #38bdf8; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <img src="img/b.jpg" class="logo" alt="Logo">
+            <div class="navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="courses.html">Bloom 101</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="code-container">
+        <a href="blog.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Blog Space</a>
+        
+        <div class="code-header">
+            <div class="tech-tags">
+                <span class="tag html-tag">HTML5</span>
+                <span class="tag css-tag">CSS3</span>
+                <span class="tag js-tag">JQuery</span>
+            </div>
+            <h1>How I Coded This Blooming Fan Site Template 🖥️</h1>
+            <div class="meta-info"><i class="fas fa-code"></i> Developer Log #01</div>
+            <p>
+                Building a website that perfectly balances bright fandom energy with professional, sleek layout structures is a fun UI challenge! Here is a breakdown of the design architecture, tools, and variables behind this template.
+            </p>
+        </div>
+
+        <div class="spec-box">
+            <h3><i class="fas fa-palette"></i> The Color Palette Config</h3>
+            <p>To avoid standard boring dark modes, I picked a highly reflective, soft dual-gradient. The backdrop blends sky blue and pastel blush pink smoothly to draw eyes directly onto the center content cards.</p>
+            <div class="mock-code">
+                background: <span class="keyword">linear-gradient</span>(135deg, #e0f2fe, #fce7f3);
+            </div>
+        </div>
+
+        <div class="spec-box">
+            <h3><i class="fas fa-mobile-alt"></i> Mobile Responsive Logic</h3>
+            <p>Using jQuery click events, class switching controls whether the navigation drawer slides open or shut on smaller screen sizes, keeping mobile views ultra tidy.</p>
+            <div class="mock-code">
+                $(<span class="variable">'#menu-btn'</span>).<span class="keyword">click</span>(<span class="keyword">function</span>(){ <br>
+                &nbsp;&nbsp;$(<span class="variable">'nav .navigation ul'</span>).<span class="keyword">addClass</span>(<span class="variable">'active'</span>);<br>
+                });
+            </div>
+        </div>
+
+        <div class="spec-box">
+            <h3><i class="fas fa-magic"></i> UI Card Micro-interactions</h3>
+            <p>Every single layout post is bounded inside glassmorphism elements using a combination of alpha-transparent white backgrounds and a subtle CSS backdrop-blur filter tool effect.</p>
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom Academy 101 🌸</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        /* --- GLOBAL BLUE & PINK THEME --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #fce7f3 50%, #e0f2fe 100%);
+            color: #334155;
+            min-height: 100vh;
+        }
+
+        /* --- NAVIGATION BAR STYLES --- */
+        header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 15px 7%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(236, 72, 153, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #ec4899;
+        }
+
+        nav .navigation ul {
+            display: flex;
+            align-items: center;
+            list-style: none;
+        }
+
+        nav .navigation ul li {
+            margin-left: 30px;
+        }
+
+        nav .navigation ul li a {
+            text-decoration: none;
+            color: #0284c7;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: 0.3s ease;
+            position: relative;
+        }
+
+        nav .navigation ul li a:hover,
+        nav .navigation ul li a.active {
+            color: #db2777;
+        }
+
+        nav .navigation ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            bottom: -5px;
+            left: 0;
+            background-color: #ec4899;
+            transition: 0.3s;
+        }
+
+        nav .navigation ul li a:hover::after,
+        nav .navigation ul li a.active::after {
+            width: 100%;
+        }
+
+        #menu-btn, #menu-close {
+            display: none;
+        }
+
+        /* --- ACADEMY CAMPUS STYLES --- */
+        .academy-container {
+            max-width: 1100px;
+            margin: 120px auto 60px;
+            padding: 20px;
+        }
+
+        .academy-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .academy-header h1 {
+            font-size: 3rem;
+            color: #0284c7;
+            margin-bottom: 10px;
+        }
+
+        .academy-header p {
+            color: #db2777;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Grid Layout for Courses */
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .course-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            border: 2px solid #ffffff;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(236, 72, 153, 0.15);
+        }
+
+        .course-icon {
+            font-size: 3rem;
+            color: #ec4899;
+            margin-bottom: 20px;
+        }
+
+        .course-card h3 {
+            font-size: 1.4rem;
+            color: #0284c7;
+            margin-bottom: 12px;
+        }
+
+        .course-card p {
+            color: #64748b;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .enroll-btn {
+            background: linear-gradient(90deg, #0ea5e9, #ec4899);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 12px rgba(236, 72, 153, 0.2);
+            transition: 0.3s;
+        }
+
+        .enroll-btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <img src="img/b.jpg" class="logo" alt="Logo">
+
+            <div class="navigation">
+                <ul>
+                    <i id="menu-close" class="fas fa-times"></i>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="courses.html" class="active">Courses</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <img src="img/menu.png" id="menu-btn" alt="Menu">
+            </div>
+        </nav>
+    </header>
+
+    <main class="academy-container">
+        
+        <div class="academy-header">
+            <h1>Bloom Academy 101 🎓</h1>
+            <p>Learn the ways of a certified fan</p>
+        </div>
+
+        <div class="course-grid">
+            
+            <div class="course-card">
+                <div class="course-icon"><i class="fas fa-bullhorn"></i></div>
+                <h3>Fanchant Proficiency</h3>
+                <p>Master the legendary "Walo hanggang dulo" chant and match the rapid-fire speed required during live dynamic drops.</p>
+                <a href="javascript:void(0);" onclick="alert('📢 ENROLLED!\n\nYour first assignment is to practice saying \'Walo hanggang dulo!\' 10 times in under 3 seconds without losing your breath. Good luck, Bloom!')" class="enroll-btn">Enroll for Free</a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon"><i class="fas fa-compact-disc"></i></div>
+                <h3>Streaming & Charting 101</h3>
+                <p>A deep dive into playlist management, looping rules, and maximizing stats across digital music platforms.</p>
+                <a href="javascript:void(0);" onclick="alert('🎧 ENROLLED!\n\nClass Requirement: Ensure your music player looping settings are configured correctly. Stream \'8\', \'Honey Honey\', and \'Sweet Tooth\' on repeat!')" class="enroll-btn">Enroll for Free</a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon"><i class="fas fa-images"></i></div>
+                <h3>Photocard Economics</h3>
+                <p>Learn how to safely trade, protect with top-loaders, and spot rare pulls without draining your life savings.</p>
+                <a href="javascript:void(0);" onclick="alert('💳 ENROLLED!\n\nLesson 1: Keep your wallet closed and back away from the marketplace group chats! Your photocard collection binder and top-loaders are being prepared.')" class="enroll-btn">Enroll for Free</a>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        $('#menu-btn').click(function(){
+            $('nav .navigation ul').addClass('active')
+        });
+        $('#menu-close').click(function(){
+            $('nav .navigation ul').removeClass('active')
+        });
+    </script>
+</body>
+</html>

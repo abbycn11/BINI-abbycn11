@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fandom Vibe Hub | Bloom Space 🌸</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #fce7f3 50%, #e0f2fe 100%);
+            color: #334155;
+            min-height: 100vh;
+            padding-top: 120px;
+        }
+
+        /* --- NAV BAR --- */
+        header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 15px 7%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(236, 72, 153, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #ec4899;
+        }
+
+        nav .navigation ul {
+            display: flex;
+            align-items: center;
+            list-style: none;
+        }
+
+        nav .navigation ul li { margin-left: 30px; }
+        nav .navigation ul li a {
+            text-decoration: none;
+            color: #0284c7;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        nav .navigation ul li a:hover { color: #db2777; }
+
+        /* --- MAIN HUB LAYOUT --- */
+        .vibe-container {
+            max-width: 1000px;
+            margin: 0 auto 60px;
+            padding: 20px;
+        }
+
+        .hub-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .hub-title h1 {
+            font-size: 2.8rem;
+            color: #0284c7;
+            margin-bottom: 10px;
+        }
+
+        .hub-title p {
+            color: #ec4899;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* The 4 Feature Grid */
+        .vibe-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .vibe-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 30px;
+            border: 2px solid #fff;
+            box-shadow: 0 10px 30px rgba(236, 72, 153, 0.05);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .vibe-card:hover {
+            transform: translateY(-5px);
+            border-color: #fbcfe8;
+        }
+
+        .vibe-card h2 {
+            font-size: 1.5rem;
+            color: #0284c7;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .vibe-card p {
+            color: #475569;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* Interactive Element Styling */
+        .interactive-box {
+            background: white;
+            border-radius: 14px;
+            padding: 15px;
+            border: 1px dashed #cbd5e1;
+            text-align: center;
+        }
+
+        .vibe-btn {
+            background: linear-gradient(135deg, #0ea5e9, #ec4899);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .vibe-btn:hover { opacity: 0.9; }
+
+        #reminder-text {
+            font-style: italic;
+            font-weight: 600;
+            color: #db2777;
+        }
+
+        /* Responsive grid adjustment */
+        @media (max-width: 768px) {
+            .vibe-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <img src="img/b.jpg" class="logo" alt="Logo">
+            <div class="navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="courses.html">Bloom 101</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="vibe-container">
+        <div class="hub-title">
+            <h1>The Fandom Vibe Station 💫</h1>
+            <p>Your portal to ultimate Bloom energy, status metrics, and comfort</p>
+        </div>
+
+        <div class="vibe-grid">
+            
+            <div class="vibe-card">
+                <h2><i class="fas fa-users"></i> Walo Hanggang Dulo</h2>
+                <p>The unbreakable bond declaration. This module keeps an active tally of the OT8 countdown timer checking the current year metrics to verify our infinite commitment stance.</p>
+                <div class="interactive-box">
+                    <p style="font-weight: bold; color: #0284c7;">Current Status: Active Forever ♾️</p>
+                </div>
+            </div>
+
+            <div class="vibe-card">
+                <h2><i class="fas fa-infinity"></i> Infinity Generator</h2>
+                <p>Need some background motivation sound waves or a boost in streaming energy? Generate a burst of positive star particles straight to your terminal space.</p>
+                <div class="interactive-box">
+                    <button class="vibe-btn" onclick="alert('♾️ Bloom energy levels maximized! Keep streaming, practicing fanchants, and supporting the girls!')">Tap for Vibe Boost</button>
+                </div>
+            </div>
+
+            <div class="vibe-card">
+                <h2><i class="fas fa-heart"></i> Lovely Reminders</h2>
+                <p>A dynamic widget built to pull uplifting quotes from BINI members whenever you need an extra bit of cheer while building or debugging interfaces.</p>
+                <div class="interactive-box">
+                    <p id="reminder-text">"Buhay ay hindi karera!" 🏃‍♀️✨</p>
+                    <button class="vibe-btn" onclick="changeReminder()" style="margin-top: 10px; padding: 6px 15px; font-size: 0.8rem;">New Reminder</button>
+                </div>
+            </div>
+
+            <div class="vibe-card">
+                <h2><i class="fas fa-award"></i> Proud Bloom Passport</h2>
+                <p>Your certified fandom tracker metrics block. Test your validation statuses and stamp your layout file instantly as a verified fan space organizer.</p>
+                <div class="interactive-box" style="text-align: left; padding-left: 20px;">
+                    <label><input type="checkbox" checked disabled> Streamed '8' today</label><br>
+                    <label><input type="checkbox" checked disabled> Bias collection updated</label><br>
+                    <label><input type="checkbox" checked disabled> Website custom coded by Abby</label>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        function changeReminder() {
+            const reminders = [
+                '"Buhay ay hindi karera!" — Karera ✨',
+                '"Salamat sa pagkapit, palagi kang sapat." — Comfort Vibe 🌸',
+                '"Always choose kindness, it costs nothing." — Aiah Motivation 🩵',
+                '"Walo hanggang dulo, walang bibitiw!" — OT8 Spirit ♾️'
+            ];
+            const randomIdx = Math.floor(Math.random() * reminders.length);
+            document.getElementById('reminder-text').innerText = reminders[randomIdx];
+        }
+    </script>
+</body>
+</html>

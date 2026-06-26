@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Bloom Space 💌</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        /* --- GLOBAL BLUE & PINK THEME --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #fce7f3 50%, #e0f2fe 100%);
+            color: #334155;
+            min-height: 100vh;
+        }
+
+        /* --- NAVIGATION BAR STYLES --- */
+        header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 15px 7%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(236, 72, 153, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #ec4899;
+        }
+
+        nav .navigation ul {
+            display: flex;
+            align-items: center;
+            list-style: none;
+        }
+
+        nav .navigation ul li {
+            margin-left: 30px;
+        }
+
+        nav .navigation ul li a {
+            text-decoration: none;
+            color: #0284c7;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: 0.3s ease;
+            position: relative;
+        }
+
+        nav .navigation ul li a:hover,
+        nav .navigation ul li a.active {
+            color: #db2777;
+        }
+
+        nav .navigation ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            bottom: -5px;
+            left: 0;
+            background-color: #ec4899;
+            transition: 0.3s;
+        }
+
+        nav .navigation ul li a:hover::after,
+        nav .navigation ul li a.active::after {
+            width: 100%;
+        }
+
+        #menu-btn, #menu-close {
+            display: none;
+        }
+
+        /* --- CONTACT CONTAINER --- */
+        .contact-container {
+            max-width: 900px;
+            margin: 120px auto 60px;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 40px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(236, 72, 153, 0.1);
+            border: 2px solid #ffffff;
+            overflow: hidden;
+        }
+
+        /* Left Side Details */
+        .contact-info {
+            background: linear-gradient(135deg, #0ea5e9, #ec4899);
+            padding: 40px 30px;
+            color: white;
+            border-radius: 18px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-info h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .contact-info p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .info-details {
+            margin: 30px 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            font-size: 1rem;
+        }
+
+        .info-item i {
+            font-size: 1.2rem;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.3rem;
+            margin-right: 15px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            opacity: 0.7;
+            transform: scale(1.1);
+        }
+
+        /* Right Side Form */
+        .contact-form {
+            padding: 20px 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #64748b;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            outline: none;
+            font-family: inherit;
+            font-size: 0.95rem;
+            color: #334155;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus, 
+        .form-group select:focus, 
+        .form-group textarea:focus {
+            border-color: #ec4899;
+            box-shadow: 0 0 10px rgba(236, 72, 153, 0.1);
+        }
+
+        .submit-btn {
+            background: linear-gradient(90deg, #0ea5e9, #ec4899);
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(236, 72, 153, 0.2);
+            transition: 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(236, 72, 153, 0.3);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+                margin-top: 100px;
+            }
+            .contact-info {
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <img src="img/b.jpg" class="logo" alt="Logo">
+
+            <div class="navigation">
+                <ul>
+                    <i id="menu-close" class="fas fa-times"></i>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <img src="img/menu.png" id="menu-btn" alt="Menu">
+            </div>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+        
+        <section class="contact-info">
+            <div>
+                <h2>Let's Connect! 🌸</h2>
+                <p>Want to talk about BINI, trade photocards, or just swap cool web design codes? Send over a message!</p>
+            </div>
+
+            <div class="info-details">
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>abbygailvillalon346@gmail.com</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Philippines</span>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/19ZsrEaKZh/"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/yr_abbyz?igsh=MWgxMzl1MWY1eTMzdQ=="><i class="fab fa-instagram"></i></a>
+                <a href="https://vt.tiktok.com/ZSCdcHt1a/"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </section>
+
+        <section class="contact-form">
+            <form action="https://formsubmit.co/abbygailvillalon346@gmail.com" method="POST">
+    <input type="hidden" name="_next" value="https://abbycn11.github.io/lezgo/contact.html">
+    
+    <input type="hidden" name="_captcha" value="false">
+
+    <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="Visitor Name" placeholder="Enter your name" required style="width: 100%; padding: 12px 15px; border: 2px solid #e2e8f0; border-radius: 10px; outline: none; margin-bottom: 20px;">
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="Visitor Email" placeholder="Enter your email" required style="width: 100%; padding: 12px 15px; border: 2px solid #e2e8f0; border-radius: 10px; outline: none; margin-bottom: 20px;">
+    </div>
+
+    <div class="form-group">
+        <label for="bias">Who is your BINI Bias? 😍</label>
+        <select id="bias" name="BINI Bias Choice" style="width: 100%; padding: 12px 15px; border: 2px solid #e2e8f0; border-radius: 10px; outline: none; margin-bottom: 20px; background: white;">
+            <option value="none">Select a member...</option>
+            <option value="aiah">Aiah</option>
+            <option value="colet">Colet</option>
+            <option value="maloi">Maloi</option>
+            <option value="gwen">Gwen</option>
+            <option value="stacey">Stacey</option>
+            <option value="mikha">Mikha</option>
+            <option value="jhoanna">Jhoanna</option>
+            <option value="sheena">Sheena</option>
+            <option value="all">OT8 (All of them! ♾️)</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="message">Your Message</label>
+        <textarea id="message" name="Fan Message Log" rows="4" placeholder="Drop your thoughts here..." required style="width: 100%; padding: 12px 15px; border: 2px solid #e2e8f0; border-radius: 10px; outline: none; margin-bottom: 20px; font-family: inherit;"></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">Send Fan Mail ✉️</button>
+</form>
+        </section>
+
+    </main>
+
+    <script>
+    // Show menu links on burger click
+    $('#menu-btn').click(function(){
+        $('nav .navigation ul').addClass('active')
+    });
+
+    // Hide navbar on click function
+    $('#menu-close').click(function(){
+        $('nav .navigation ul').removeClass('active')
+    });
+
+    // Handle Fan Mail Form Submission
+    $('#fanMailForm').on('submit', function(e) {
+        e.preventDefault(); // Prevents the page from refreshing
+        
+        let name = $('#name').val();
+        let bias = $('#bias option:selected').text();
+        let message = $('#message').val();
+        
+        alert(`📬 Fan Mail Dispatched!\n\nFrom: ${name}\nBias: ${bias}\nMessage: "${message}"`);
+        
+        this.reset(); // Clears out the form inputs
+    });
+</script>
+</body>
+</html>

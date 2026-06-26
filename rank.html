@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BINI Discography Ranking 🎧</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e0f2fe 0%, #fce7f3 50%, #e0f2fe 100%);
+            color: #334155;
+            min-height: 100vh;
+            padding-top: 120px;
+        }
+
+        /* --- NAV BAR --- */
+        header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 15px 7%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(236, 72, 153, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #ec4899;
+        }
+
+        nav .navigation ul {
+            display: flex;
+            align-items: center;
+            list-style: none;
+        }
+
+        nav .navigation ul li { margin-left: 30px; }
+        nav .navigation ul li a {
+            text-decoration: none;
+            color: #0284c7;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        nav .navigation ul li a:hover { color: #db2777; }
+
+        /* --- CONTAINER --- */
+        .disco-container {
+            max-width: 850px;
+            margin: 0 auto 60px;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(236, 72, 153, 0.1);
+            border: 2px solid #ffffff;
+        }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #db2777;
+            font-weight: 600;
+            margin-bottom: 25px;
+            transition: 0.2s;
+        }
+        .back-btn:hover { transform: translateX(-5px); }
+
+        .disco-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .disco-header h1 {
+            font-size: 2.5rem;
+            color: #0284c7;
+            margin-bottom: 10px;
+        }
+
+        .disco-header p {
+            color: #ec4899;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* --- RANKING CARDS --- */
+        .rank-card {
+            display: flex;
+            align-items: center;
+            background: white;
+            padding: 20px;
+            border-radius: 18px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.02);
+            border: 2px solid #fff;
+            transition: transform 0.3s ease;
+        }
+
+        .rank-card:hover {
+            transform: scale(1.02);
+            border-color: #fbcfe8;
+        }
+
+        .number-badge {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            background: linear-gradient(135deg, #0ea5e9, #ec4899);
+            width: 55px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+
+        .track-info {
+            flex-grow: 1;
+        }
+
+        .track-info h3 {
+            font-size: 1.3rem;
+            color: #334155;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .track-info p {
+            color: #64748b;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <img src="img/b.jpg" class="logo" alt="Logo">
+            <div class="navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="courses.html">Bloom 101</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="disco-container">
+        <a href="blog.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Blog Space</a>
+        
+        <div class="disco-header">
+            <h1>The Sweet Tooth Discography Ranking 🎧</h1>
+            <p>Every track ranked by pure aesthetic and vibe</p>
+        </div>
+
+        <div class="rank-card">
+            <div class="number-badge">1</div>
+            <div class="track-info">
+                <h3>8 ♾️</h3>
+                <p>The ultimate number one. It represents the beautiful bond of the girls—walo hanggang dulo. It's emotional, timeless, and holds the deepest place in every Bloom's heart.</p>
+            </div>
+        </div>
+
+        <div class="rank-card">
+            <div class="number-badge">2</div>
+            <div class="track-info">
+                <h3>Honey Honey 🍯</h3>
+                <p>An absolute unreleased/classic favorite! It gives immediate sweet, golden vibes that make you feel all warm inside. The perfect track to play on repeat while coding.</p>
+            </div>
+        </div>
+
+        <div class="rank-card">
+            <div class="number-badge">3</div>
+            <div class="track-info">
+                <h3>Sweet Tooth 🍰</h3>
+                <p>Exactly like a massive sugar rush! This track is bubbly, playful, and hits that perfect cute pop aesthetic. It matches the pink theme of this site flawlessly.</p>
+            </div>
+        </div>
+
+        <div class="rank-card">
+            <div class="number-badge">4</div>
+            <div class="track-info">
+                <h3>Karera 🏃‍♀️✨</h3>
+                <p>The ultimate comfort anthem. When life or web design gets overwhelming, this song reminds us that there's no need to rush and we can go at our own pace.</p>
+            </div>
+        </div>
+
+        <div class="rank-card">
+            <div class="number-badge">5</div>
+            <div class="track-info">
+                <h3>Blush ☺️🩷</h3>
+                <p>Pure butterflies! It's sweet, charming, and captures that perfect feeling of having a massive crush. A brilliant track to close out the ultimate top 5 layout.</p>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
